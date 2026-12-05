@@ -1,0 +1,21 @@
+name: MinhKhaBooster
+options:
+  bundleIdPrefix: com.minhkha
+  deploymentTarget:
+    iOS: "15.0"
+targets:
+  MinhKhaBooster:
+    type: application
+    platform: iOS
+    sources:
+      - MinhKhaBooster
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: com.minhkha.iosbooster
+        PRODUCT_NAME: MinhKha iOS Booster
+        INFOPLIST_KEY_CFBundleDisplayName: MinhKha Booster
+        INFOPLIST_KEY_UIUserInterfaceStyle: Dark
+        INFOPLIST_KEY_NSAppTransportSecurity_NSAllowsLocalNetworking: YES
+        SWIFT_VERSION: 5.0
+        TARGETED_DEVICE_FAMILY: "1"
+        SUPPORTS_MACCATALYST: NO
